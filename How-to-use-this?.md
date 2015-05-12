@@ -14,11 +14,11 @@
 ![JADE GUI on Global Scheduling Agent](http://s12.postimg.org/c265o3cz1/image.png)
 
 
-6. As shown in Figure , GSA is running on IP address 10.251.217.120 port number 1099. When you start any agent except GSA, IP configuration opens. Fill in IP address of GSA there (Figure).
+6. As shown in screenshot, GSA is running on IP address 10.251.217.120 port number 1099. When you start any agent except GSA, IP configuration opens. Fill in IP address of GSA there (see screenshot).
  
 ![IP address input](http://s12.postimg.org/i0fdkl6jx/image.png)
 
-All connected agents are listed below the ‘Main-Container’ tree as shown in figure.
+All connected agents are listed below the ‘Main-Container’ tree as shown in screenshot.
 
 **CAUTION :**
 
