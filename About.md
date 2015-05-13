@@ -1,6 +1,6 @@
 ## What is MAS project?
 
-Multi-Agent SYstem for Manufacturing project is part of research carried out by Mechanical Engineering Department, IIT Delhi on Multi Agent System.
+The Multi-Agent SYstem for Manufacturing project is part of research carried out by Mechanical Engineering Department, IIT Delhi on Multi Agent System.
 
 ##What is MAS-GUI?
 
